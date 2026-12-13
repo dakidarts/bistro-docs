@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Features",
+    "url": "features.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Overview",
+    "url": "overview.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Installation",
+    "url": "installation.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Configuration",
+    "url": "configuration.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Content Studio",
+    "url": "content-studio.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Dashboard",
+    "url": "dashboard.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Payments",
+    "url": "payments.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Newsletter",
+    "url": "newsletter.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Analytics",
+    "url": "analytics.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Deployment",
+    "url": "deployment.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Licensing",
+    "url": "licensing.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Distribution",
+    "url": "distribution.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Testing",
+    "url": "testing.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Reference",
+    "url": "reference.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Index",
+    "url": "index.html",
+    "group": "Manual"
+  }
+]
