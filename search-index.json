@@ -65,6 +65,26 @@
     "group": "Manual"
   },
   {
+    "title": "Email Studio",
+    "url": "email-studio.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Banner Studio",
+    "url": "banner-studio.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Media Library",
+    "url": "media-library.html",
+    "group": "Manual"
+  },
+  {
+    "title": "Account",
+    "url": "account.html",
+    "group": "Manual"
+  },
+  {
     "title": "Reference",
     "url": "reference.html",
     "group": "Manual"
