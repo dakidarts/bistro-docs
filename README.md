@@ -29,7 +29,10 @@ This repository is the generated buyer manual for **Bistro** - a dynamically bra
 | [![Banner Studio](assets/shots/banner-studio.png)](assets/shots/banner-studio.png) **Banner Studio** | Layers, template library, live preview and device widths. |
 | [![Banner template library](assets/shots/banner-templates.png)](assets/shots/banner-templates.png) **Banner template library** | Announcement, strip and popup presets including media. |
 | [![Media library drawer](assets/shots/media-drawer.png)](assets/shots/media-drawer.png) **Media library drawer** | Right-side telemetry, usage, metadata and actions. |
+| [![Reservations](assets/shots/reservation.png)](assets/shots/reservation.png) **Reservations** | Polished booking section with room, party and occasion fields. |
 | [![Account centre](assets/shots/account-centre.png)](assets/shots/account-centre.png) **Account centre** | Profile photo, left navigation and rich customer panels. |
+| [![Profile](assets/shots/account-profile.png)](assets/shots/account-profile.png) **Profile** | Profile photo, contact details and preferences. |
+| [![Sign in](assets/shots/login.png)](assets/shots/login.png) **Sign in** | Branded editorial sign-in with light and dark support. |
 | [![Staff console](assets/shots/console.png)](assets/shots/console.png) **Staff console** | KPIs, queues and recent activity across the restaurant. |
 | [![Payments settings](assets/shots/payments-settings.png)](assets/shots/payments-settings.png) **Payments settings** | Encrypted Stripe, PayPal and Flutterwave credentials. |
 
